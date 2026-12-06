@@ -1,6 +1,8 @@
 <!-- <h1>Skills</h1> -->
 <section class="skills">
-  <div class="skill" *ngFor="let skill of skills">
-    <img [src]="skill.svgPath" [alt]="skill.title">
-  </div>
+  @for (skill of skills; track skill) {
+    <div class="skill">
+      <img [src]="skill.svgPath" [alt]="skill.title">
+    </div>
+  }
 </section>

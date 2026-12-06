@@ -1,14 +1,12 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { technologies } from '../../../support/contents';
 // import { technologies } from '../../support/contents';
 
 @Component({
   selector: 'app-skills',
   standalone: true,
-  imports: [
-    CommonModule
-  ],
+  imports: [],
   templateUrl: './skills.component.html',
   styleUrl: './skills.component.css'
 })

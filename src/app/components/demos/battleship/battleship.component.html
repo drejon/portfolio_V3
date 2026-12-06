@@ -5,8 +5,10 @@
       <a href="">home</a>
     </section>
   </header>
-  
+
   <section class="board">
-    <div class="tile" *ngFor="let tile of userBoard"> </div>
+    @for (tile of userBoard; track tile) {
+      <div class="tile"> </div>
+    }
   </section>
 </main>

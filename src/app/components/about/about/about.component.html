@@ -1,0 +1,21 @@
+<main>
+  <app-contact/>
+  <aside>
+    <header>
+      <h1><u>{{ hackapet.title }}</u></h1>
+      @for (paragraph of hackapet.description; track paragraph) {
+        <p>
+          {{ paragraph }}
+        </p>
+      }
+      <a [href]=hackapet.repo>repository</a>
+      <section class="tags">
+        @for (tag of hackapet.tags; track tag) {
+          <span>
+            {{ tag }}
+          </span>
+        }
+      </section>
+    </header>
+  </aside>
+</main>

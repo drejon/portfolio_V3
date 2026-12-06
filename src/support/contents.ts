@@ -2,7 +2,7 @@
 export const projects = [
   {
     title: 'Hackapet',
-    repo: 'https://github.com/hackapet-project/petsync-web',
+    repo: 'https://github.com/hackapet-project/petsync_web_V2/tree/dev',
     about: '/about/hackapet',
   },
   {
@@ -29,10 +29,10 @@ export const experience = [
     title: 'Frontend Developer',
     company: 'SearchIT',
     description: `
-      Working for Accenture and BBVA developing custom software.
+      Working for Accenture and BBVA, improving time consuming in PR reviewing with custom apps in express, html and js.
     `,
     date: 'Nov 2025 - Present',
-    tags: ['Cells']
+    tags: [ 'Cells', 'Express', 'MicroFrontends', 'WebDriverIO', 'Vite', 'Cucumber' ]
   },
   {
     title: 'Software Developer',
@@ -77,7 +77,7 @@ export const experience = [
 export const studies = [
   {
     title: 'Web Application Development',
-    date: 'Sept 2024 - Present',
+    date: 'Sept 2024 - Jun 2025',
     center: 'IES Jaume II'
   },
   {

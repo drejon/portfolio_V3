@@ -1,13 +1,11 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+
 import { experience } from '../../../support/contents';
 
 @Component({
   selector: 'app-experience',
   standalone: true,
-  imports: [
-    CommonModule,
-  ],
+  imports: [],
   templateUrl: './experience.component.html',
   styleUrl: './experience.component.css'
 })
